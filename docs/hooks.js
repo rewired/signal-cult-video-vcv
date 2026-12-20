@@ -280,7 +280,7 @@ const audioProject="https://github.com/rewired/signal-cult-audio-vcv"
 const driftRequirement=`<div class="quicklinks">
 <b>Required for the patch</b>
 <a href="${audioProject}" target="_blank" rel="noopener">Signal Cult Audio · Drift ↗</a>
-<a href="${audioProject}/releases" target="_blank" rel="noopener">Download Drift ↗</a>
+<a href="https://rewired.github.io/signal-cult-vcv/#combined" target="_blank" rel="noopener">Signal Cult 2.1.0 ↗</a>
 </div>`
 function druckkammer(){
  const beat=60/130,bar=beat*4
