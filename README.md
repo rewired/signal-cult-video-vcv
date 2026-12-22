@@ -1,3 +1,11 @@
+# Signal Cult has moved
+
+[Signal Cult for VCV Rack](https://rewired.github.io/signal-cult-rack/) · [Documentation](https://rewired.github.io/signal-cult-rack/video/) · [Source and issues](https://github.com/rewired/signal-cult-rack) · [Current releases](https://github.com/rewired/signal-cult-rack/releases)
+
+This repository preserves earlier releases, downloads and links. The original README follows for historical reference.
+
+---
+
 # Signal Cult Video · 52 modules for video synthesis inside VCV Rack
 
 **[Tidal Memory](docs/Tidal%20Memory.md) · 0.9.13** · Islands tracks connected regions in a growing Reaction Diffusion mask. Time Field delays each island’s color while Relief lifts the surface on every kick. Download the patch in all four chapters.
